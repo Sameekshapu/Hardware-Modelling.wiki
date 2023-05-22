@@ -44,14 +44,17 @@ result of the addition will be your memory address, from where the data will be 
 In the load instruction no other arithmetic calculations required, only this addition to compute the effective address or the operand
 address. So, that is, what is mentioned here in the EX stage; for such load and store instructions, we can also do the effective address calculation.
 
-Step 4 : MEMORY ACCESS (MEM) / BRANCH COMPLETION
+## Step 4 : MEMORY ACCESS (MEM) / BRANCH COMPLETION
 
 Here we can actually do the memory access, read and write from memory and also for branch instruction, we can also decide whether to branch or not and the last stage WB, it is register write back.
 
 
-Step 5 : REGISTER WRITE BACK (WB) 
+## Step 5 : REGISTER WRITE BACK (WB) 
 
 Let us say I have an ADD R1, R2, R3 instruction; so, R2 and R3 will be added; the result will be stored in R1. So, the result stored in R1; this will be taking place in the WB stage last stage, WB stands for Write-back, Register Write-back.
+
+
+
 
 
 
