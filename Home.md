@@ -2,7 +2,8 @@
 
  Pipeline Implementation of a Processor 
 
-Key Points 
+Key Points : 
+
 Any instruction can "add", "load", "branch"
 
 It is important to know that the RISC processor we are looking is at "MIPS32".
@@ -33,21 +34,6 @@ Note : The new value is stored in a register NPC, for byte addressable memory, P
 ###  IF :     
      IR <--- Mem[PC];
      NPC <--- PC + 1;
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 ## Step 2 : INSTRUCTION DECODE
@@ -56,6 +42,27 @@ We are trying to decode the Opcode and find
 out what kind of instruction it is? Is it add, subtract, multiply or what. And in parallel while decoding is going on as I have said; we also do some register prefetching.
 
 We need to prefetch the registers, not only that assuming that there will be a 16-bit immediate data, we will take that last 16-bit of that instruction and we will be doing a sign extension to 32-bits.
+
+### ---> Opcode is 6 bits(bits 31:26)
+### ---> First source operand is (25:21)
+### ---> Second Source operand is (bits 20:16)
+### ---> 16 bit immediate data (bits 15:0)
+### ---> 26 bit immediate data (bits 25:0)
+
+Decoding is done parallel with raeding the register operands rs and rt.
+In similar way, immediate data are sign extended. 
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Step 3 : EXECUTION
 Here we, actually an arithmetic logic unit is used. Here we
