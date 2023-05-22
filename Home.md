@@ -18,3 +18,29 @@ What is Instruction cycle?
 
 Instruction Cycle refers to a time period that is required for the execution of a complete instruction.
 
+Let us look into each of the instruction set in detail
+
+## Step 1 : INSTRUCTION FETCH
+
+We are fetching instruction from the memory. We know that the Program Counter(PC) already contain the address of the next instructions.So, simply whatever is there in PC from that memory location we read that is instruction fetch.
+
+## Step 2 : INSTRUCTION DECODE
+
+We are trying to decode the Opcode and find
+out what kind of instruction it is? Is it add, subtract, multiply or what. And in parallel while decoding is going on as I have said; we also do some register prefetching.
+
+We need to prefetch the registers, not only that assuming that there will be a 16-bit immediate data, we will take that last 16-bit of that instruction and we will be doing a sign extension to 32-bits.
+
+## Step 3 : EXECUTION
+Here we, actually an arithmetic logic unit is used. Here we
+execute the instruction or for some instructions, we can we have to compute the effective
+address.
+
+![Untitled Diagram drawio (5)](https://github.com/Sameekshapu/Hardware-Modelling/assets/109358747/2922c604-7695-410b-87cc-ac7e75a3f709)
+
+
+
+
+
+
+
