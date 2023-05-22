@@ -49,8 +49,8 @@ We need to prefetch the registers, not only that assuming that there will be a 1
 ### ---> 16 bit immediate data (bits 15:0)
 ### ---> 26 bit immediate data (bits 25:0)
 
-Decoding is done parallel with raeding the register operands rs and rt.
-In similar way, immediate data are sign extended. 
+Decoding is done parallel with reading the register operands rs and rt.
+In similar way, immediate data are sign extended.
 
 
 
