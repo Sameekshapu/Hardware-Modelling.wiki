@@ -38,6 +38,21 @@ address.
 
 ![Untitled Diagram drawio (5)](https://github.com/Sameekshapu/Hardware-Modelling/assets/109358747/2922c604-7695-410b-87cc-ac7e75a3f709)
 
+The load instruction that we talked about was like this; load let us say R5, 56, R12. So, the value of 56 and R12 they will be added and the
+result of the addition will be your memory address, from where the data will be loaded into R5.
+
+## Step 4 : EXECUTION
+
+In the load instruction no other arithmetic calculations required, only this addition to compute the effective address or the operand
+address. So, that is, what is mentioned here in the EX stage; for such load and store instructions, we can also do the effective address calculation.
+
+
+
+
+
+
+
+
 
 
 
