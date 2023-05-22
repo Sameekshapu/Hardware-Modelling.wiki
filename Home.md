@@ -24,6 +24,32 @@ Let us look into each of the instruction set in detail
 
 We are fetching instruction from the memory. We know that the Program Counter(PC) already contain the address of the next instructions.So, simply whatever is there in PC from that memory location we read that is instruction fetch.
 
+### ---> Every MIPS32 is of 32 bits
+### ---> Every memory word is of 32 bits & has a unique address.
+### ---> For a branch instruction new value of PC may be target address. PC is not updated in this stage.
+
+Note : The new value is stored in a register NPC, for byte addressable memory, PC has to be incremented by 4.
+
+###  IF :     
+     IR <--- Mem[PC];
+     NPC <--- PC + 1;
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Step 2 : INSTRUCTION DECODE
 
 We are trying to decode the Opcode and find
@@ -52,6 +78,7 @@ Here we can actually do the memory access, read and write from memory and also f
 ## Step 5 : REGISTER WRITE BACK (WB) 
 
 Let us say I have an ADD R1, R2, R3 instruction; so, R2 and R3 will be added; the result will be stored in R1. So, the result stored in R1; this will be taking place in the WB stage last stage, WB stands for Write-back, Register Write-back.
+
 
 
 
