@@ -53,15 +53,11 @@ Decoding is done parallel with reading the register operands rs and rt.
 In similar way, immediate data are sign extended.
 
 
-
-
-
-
-
-
-
-
-
+### ID
+        A <--- Reg[rs];
+        B <--- Reg[rt];
+        Imm <---(IR 15)^16 ## IR 15-0 // Sign 16bit immediate field 
+        Imm1 <--- (IR 25)^6 ## IR 25-0 // Sign 26bit immediate field 
 
 
 ## Step 3 : EXECUTION
