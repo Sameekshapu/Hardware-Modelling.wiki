@@ -13,3 +13,8 @@ Division of instruction execution cycle into five important steps:
 |3|EX| Execution / Effective Address Calculation |
 |4|MEM| Memory Access / Branch Completition |
 |5|WB| Register Write Back |
+
+What is Instruction cycle?
+
+Instruction Cycle refers to a time period that is required for the execution of a complete instruction.
+
